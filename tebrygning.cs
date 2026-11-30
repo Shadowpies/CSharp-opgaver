@@ -28,15 +28,17 @@ class Tebrygning
         Console.WriteLine("Vælg en kop");
 
         string styrke = "";
-        while (styrke.ToLower() != "mild" && styrke != "mellem" && styrke != "stærk")
+        while (styrke.ToLower() != "y")
         {
-            Console.WriteLine("Hvor stærk skal teen være? (mild, mellem eller stærk)");
+            Console.WriteLine("Hvor stærk skal teen være mild?");
+            styrke = Console.ReadLine().ToLower();
+            Console.WriteLine("Hvor stærk skal teen være mellem?");
+            styrke = Console.ReadLine().ToLower();
+            Console.WriteLine("Hvor stærk skal teen være stærkt?");
             styrke = Console.ReadLine().ToLower();
 
-            if (styrke != "mild" && styrke != "mellem" && styrke != "stærk")
-            {
-                Console.WriteLine("Skriv mild, mellem eller stærk");
-            } 
+
+            
         }
 
         Console.WriteLine("Vil du tilføje 20 ml mælk? (Y/n)");
