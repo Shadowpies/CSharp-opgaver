@@ -16,7 +16,7 @@ class Tebrygning
         string kedel = "";
         while (kedel.ToLower() != "y")
         {
-            Console.WriteLine("Er elkedlen tændt? (y/n)");
+            Console.WriteLine("Er elkedlen tændt? (Y/n)");
             kedel = Console.ReadLine().ToLower();
 
             if (kedel != "y")
@@ -36,7 +36,7 @@ class Tebrygning
             if (styrke != "mild" && styrke != "mellem" && styrke != "stærk")
             {
                 Console.WriteLine("Skriv mild, mellem eller stærk");
-            }
+            } 
         }
 
         Console.WriteLine("Vil du tilføje 20 ml mælk? (Y/n)");
@@ -65,25 +65,28 @@ class Tebrygning
             }
             else if (svar == "y")
             {
-                Console.WriteLine("Hvor mange teskefulde sukker? (1, 2 eller 3)");
-                int antal = int.Parse(Console.ReadLine());
-
-                if (antal >= 1 && antal <= 3 - sukker)
+                    Console.WriteLine("Hvor mange teskefulde sukker? (1, 2 eller 3)");
+                    int antal = int.Parse(Console.ReadLine());
+                if (antal != Int16)
                 {
-                    sukker = sukker + antal;
+                    
+                }
+                    if (antal >= 1 && antal <= 3 - sukker)
+                    {
+                        sukker = sukker + antal;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Du kan højst have 3 teskefulde sukker i alt");
+                    }
                 }
                 else
                 {
-                    Console.WriteLine("Du kan højst have 3 teskefulde sukker i alt");
+                    Console.WriteLine("Svar (Y/n)");
                 }
             }
-            else
-            {
-                Console.WriteLine("Svar (Y/n)");
-            }
-        }
 
-        Console.WriteLine("Du har valgt " + styrke + " te med " + sukker + " teskefulde sukker");
-        Console.WriteLine("Teen er færdig!");
+            Console.WriteLine("Du har valgt " + styrke + " te med " + sukker + " teskefulde sukker");
+            Console.WriteLine("Teen er færdig!");
+        }
     }
-}
