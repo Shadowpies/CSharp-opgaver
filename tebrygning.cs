@@ -5,7 +5,7 @@ class Tebrygning
         Console.WriteLine("Klar til at lave te? (Y/n)");
         string start = Console.ReadLine().ToLower();
 
-        if (start.ToLower() != "y")
+        if (start != "y")
         {
             Console.WriteLine("Du fik ikke lavet te");
             return;
@@ -19,7 +19,7 @@ class Tebrygning
             Console.WriteLine("Er elkedlen tændt? (y/n)");
             kedel = Console.ReadLine().ToLower();
 
-            if (kedel.ToLower() != "y")
+            if (kedel != "y")
             {
                 Console.WriteLine("Tænd elkedlen");
             }
@@ -42,13 +42,13 @@ class Tebrygning
         Console.WriteLine("Vil du tilføje 20 ml mælk? (Y/n)");
         string mælk = Console.ReadLine().ToLower();
 
-        while (mælk.ToLower() != "y" && mælk.ToLower() != "n")
+        while (mælk != "y" && mælk != "n")
         {
             Console.WriteLine("Svar ja eller nej");
             mælk = Console.ReadLine().ToLower();
         }
 
-        if (mælk.ToLower() == "y")
+        if (mælk == "y")
         {
             Console.WriteLine("Tilføj 20 ml mælk");
         }
@@ -59,11 +59,11 @@ class Tebrygning
             Console.WriteLine("Vil du have sukker? (Y/n)");
             string svar = Console.ReadLine().ToLower();
 
-            if (svar.ToLower() == "n")
+            if (svar == "n")
             {
                 break;
             }
-            else if (svar.ToLower() == "y")
+            else if (svar == "y")
             {
                 Console.WriteLine("Hvor mange teskefulde sukker? (1, 2 eller 3)");
                 int antal = int.Parse(Console.ReadLine());
