@@ -1,6 +1,6 @@
 
 
-string[] myCars = {'Dacia Logan','Opel Corsa', 'BMW X1'};
+string[] myCars = {"Dacia Logan","Opel Corsa", "BMW X1"};
 //myCars[1] = "Do a flip";
 
 int numberOfCar = 0;
@@ -27,9 +27,4 @@ foreach (string car in myCars)
     }
     Console.WriteLine(car);
     numberOfCar++;
-}
-
-enum collections
-{
-    
 }

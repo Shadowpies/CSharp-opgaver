@@ -27,18 +27,31 @@ class Tebrygning
 
         Console.WriteLine("Vælg en kop");
 
+        string valgtStyrke = "";
         string styrke = "";
         while (styrke.ToLower() != "y")
         {
-            Console.WriteLine("Hvor stærk skal teen være mild?");
+            Console.WriteLine("Hvor stærk skal teen være mild? (Y/n)");
             styrke = Console.ReadLine().ToLower();
-            Console.WriteLine("Hvor stærk skal teen være mellem?");
+            if(styrke.ToLower() == "y")
+            {
+                valgtStyrke = "mild";
+                break;
+            }
+            Console.WriteLine("Hvor stærk skal teen være mellem? (Y/n)");
             styrke = Console.ReadLine().ToLower();
-            Console.WriteLine("Hvor stærk skal teen være stærkt?");
+            if(styrke.ToLower() == "y")
+            {
+                valgtStyrke = "mellem";
+                break;
+            }
+            Console.WriteLine("Hvor stærk skal teen være stærkt? (Y/n)");
             styrke = Console.ReadLine().ToLower();
-
-
-            
+            if(styrke.ToLower() == "y")
+            {
+                valgtStyrke = "stærkt";
+                break;
+            }
         }
 
         Console.WriteLine("Vil du tilføje 20 ml mælk? (Y/n)");
@@ -69,10 +82,6 @@ class Tebrygning
             {
                     Console.WriteLine("Hvor mange teskefulde sukker? (1, 2 eller 3)");
                     int antal = int.Parse(Console.ReadLine());
-                if (antal != Int16)
-                {
-                    
-                }
                     if (antal >= 1 && antal <= 3 - sukker)
                     {
                         sukker = sukker + antal;
@@ -88,7 +97,7 @@ class Tebrygning
                 }
             }
 
-            Console.WriteLine("Du har valgt " + styrke + " te med " + sukker + " teskefulde sukker");
+            Console.WriteLine("Du har valgt " + valgtStyrke + " te med " + sukker + " teskefulde sukker");
             Console.WriteLine("Teen er færdig!");
         }
     }
