@@ -1,0 +1,15 @@
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\bin\Debug\net10.0\debugging.exe
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\bin\Debug\net10.0\debugging.deps.json
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\bin\Debug\net10.0\debugging.runtimeconfig.json
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\bin\Debug\net10.0\debugging.dll
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\bin\Debug\net10.0\debugging.pdb
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.AssemblyInfoInputs.cache
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.AssemblyInfo.cs
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.csproj.CoreCompileInputs.cache
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.sourcelink.json
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.dll
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\refint\debugging.dll
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.pdb
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\debugging.genruntimeconfig.cache
+c:\Users\marcu\Desktop\it, medier og teknik skole\værksted\code\visual_studio_codding\C#\Skole\H1\CSharp-opgaver\debugging\obj\Debug\net10.0\ref\debugging.dll
